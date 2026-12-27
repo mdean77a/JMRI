@@ -318,6 +318,17 @@
         </keyvaluepair>
       </attributepairs>
     </locomotive>
+    <locomotive id="B&amp;O EM-1 2-8-8-4" fileName="B_O_EM_1_2_8_8_4.xml" roadNumber="7627" roadName="Baltimore @ Ohio" mfg="Bachmann (Spectrum)" owner="Mike Dean" model="80452" dccAddress="7627" comment="" developerID="-1" manufacturerID="101" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="">
+      <dateUpdated>2026-12-12T19:41:52.628+00:00</dateUpdated>
+      <decoder model="4 function decoder (36-550)" family="E-Z Command decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="7627" longaddress="yes" />
+        <number>7627</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+    </locomotive>
     <locomotive id="Big Boy 4023" fileName="Big_Boy_4_8_8_4.xml" roadNumber="4023" roadName="Union Pacific" mfg="Athearn" owner="Mike Dean" model="22904" dccAddress="4023" comment="$418&lt;?p?&gt;Had to return to Athearn for repairs" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="">
       <dateUpdated>2021-01-02T19:43:05.387+00:00</dateUpdated>
       <decoder model="Bigboy 4-8-8-4" family="Tsunami Steam Genesis OEM" comment="" maxFnNum="28" />
