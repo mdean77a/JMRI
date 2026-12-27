@@ -38,8 +38,8 @@ class StartNW8997(jmri.jmrit.automat.AbstractAutomaton):
         print("and then restore the mainline, eliminating power to staging.")
         print("==================================================================")
         #Open staging via track 6
-        self.openNWTrack6()
-        print("Power should be on to track 6 caboose")
+        self.openNWTrack2()
+        print("Power should be on to track 2 caboose")
         self.throttle = self.getThrottle(8997, True)
         self.startUpRoutines()
 
@@ -78,7 +78,7 @@ class StartNW8997(jmri.jmrit.automat.AbstractAutomaton):
         self.waitMsec(10000)
         print("Now set reverse and open the bypass track")
         self.throttle.setIsForward(False)
-        self.openNWBypass()
+        self.openNWTrack2()
         print("Reverse speed at 15%")
         self.throttle.setSpeedSetting(0.15)
         self.throttle.setF1(True)
@@ -87,7 +87,7 @@ class StartNW8997(jmri.jmrit.automat.AbstractAutomaton):
         self.waitSensorInactive([self.westSWSensor])
         self.throttle.setSpeedSetting(0.1)
         print("Sensor inactive - will drive for 28 seconds at 10%")
-        self.waitMsec(28000)
+        self.waitMsec(25000)
         print("Throttle speed zero")
         self.throttle.setSpeedSetting(0)
         self.throttle.setF1(False)
