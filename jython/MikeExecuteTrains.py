@@ -7,8 +7,10 @@ import jmri
 
 global TrainNW8997 
 TrainNW8997 = jmri.util.FileUtil.getExternalFilename("scripts:MikeStartNW8997.py")
-global TrainSW5488
-TrainSW5488 = jmri.util.FileUtil.getExternalFilename("scripts:MikeStartSW5488.py")
+global TrainNW5488
+TrainNW5488 = jmri.util.FileUtil.getExternalFilename("scripts:MikeStartNW5488.py")
+global TrainNW2570
+TrainNW2570 = jmri.util.FileUtil.getExternalFilename("scripts:MikeStartNW2570.py")
 
 class ExecuteTrains(jmri.jmrit.automat.AbstractAutomaton):
 
@@ -26,12 +28,14 @@ class ExecuteTrains(jmri.jmrit.automat.AbstractAutomaton):
 
     def handle(self):
 	memories.provideMemory("Train Done").setValue("No")
+        execfile(TrainNW5488)
+        self.checkTrainDone()
         execfile(TrainNW8997)
         self.checkTrainDone()
-        execfile(TrainSW5488)
+        execfile(TrainNW2570)
         self.checkTrainDone()
-        #execfile(TrainNW8997)
-        #self.checkTrainDone()
+        execfile(TrainNW5488)
+        self.checkTrainDone()
         return False
 
 a = ExecuteTrains()

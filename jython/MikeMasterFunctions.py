@@ -14,6 +14,7 @@ def getTableData(self):
     self.track3SW = sensors.provideSensor("SW Staging Track 3")
     self.track6NW = sensors.provideSensor("NW Staging Track 6")
     self.track2NW = sensors.provideSensor("NW Staging Track 2")
+    self.track5NW = sensors.provideSensor("NW Staging Track 5")
     
 #Get relevant turnouts
     self.to403 = turnouts.getTurnout("Staging NW Turnout 403")
@@ -96,6 +97,11 @@ def openNWTrack2(self):
     self.track2NW.setCommandedState(ACTIVE)
     self.track2NW.setCommandedState(INACTIVE)
     print("Track 2 should be open")
+    return
+def openNWTrack5(self):
+    self.track5NW.setCommandedState(ACTIVE)
+    self.track5NW.setCommandedState(INACTIVE)
+    print("Track 5 should be open")
     return
     
 def openNWBypass(self):
